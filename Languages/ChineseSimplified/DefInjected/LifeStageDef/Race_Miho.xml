@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: baby -->
+  <MiholikeBaby.label>婴儿</MiholikeBaby.label>
+  <!-- EN: child -->
+  <MiholikeChild.label>儿童</MiholikeChild.label>
+  <!-- EN: preteen -->
+  <MiholikePreTeenager.label>少年前期</MiholikePreTeenager.label>
+  <!-- EN: teenager -->
+  <MiholikeTeenager.label>少年</MiholikeTeenager.label>
+</LanguageData>

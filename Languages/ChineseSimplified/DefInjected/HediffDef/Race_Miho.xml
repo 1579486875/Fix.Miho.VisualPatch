@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- EN: hidden hediff -->
+  <Miho_Hidden_Hediff_Base.description>隐藏 Hediff</Miho_Hidden_Hediff_Base.description>
+
+  <!-- EN: Tail -->
+  <Miho_Tail_Hediff.label>尾巴</Miho_Tail_Hediff.label>
+  <Miho_Tail_Hediff.description>尾巴</Miho_Tail_Hediff.description>
+
+  <!-- EN: Hidden -->
+  <Miho_Hidden_Hediff.label>隐藏</Miho_Hidden_Hediff.label>
+  <Miho_Hidden_Hediff.description>隐藏</Miho_Hidden_Hediff.description>
+
+  <!-- EN: large ears -->
+  <Miho_Ear_Hediff.label>大耳朵</Miho_Ear_Hediff.label>
+  <Miho_Ear_Hediff.description>大耳朵</Miho_Ear_Hediff.description>
+
+  <!-- EN: don't shoot -->
+  <Miho_DontShootMe_Hediff.label>别射我啊</Miho_DontShootMe_Hediff.label>
+  <Miho_DontShootMe_Hediff.description>别射我啊</Miho_DontShootMe_Hediff.description>
+</LanguageData>
