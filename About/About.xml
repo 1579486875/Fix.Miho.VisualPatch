@@ -5,7 +5,7 @@
 	<author>大赢经直插白皮赢道（原模组作者：Ay）</author>
 
 	<packageId>Fix.Miho.VisualPatch</packageId>
-	<modVersion>1.6.2</modVersion>
+	<modVersion>1.6.3</modVersion>
 	<url>https://github.com/1579486875/Fix.Miho.VisualPatch</url>
 
 	<supportedVersions>
@@ -22,6 +22,11 @@
 5.SA器官微调
 注意：本mod对4~11岁miho儿童效果最好，1~3岁头部偏低无法单独调整
 	
+
+【语言】
+简体中文：本模组自带中文翻译（16 个键），覆盖种族名、说明、5 个健康状态、毛发污渍、4 个生命阶段。
+  译法与游戏本体对齐（婴儿 / 儿童 / 少年）。
+  原模组的这些字段是韩文与英文混排（从韩文原版复制而来），未启用中文时看到的是原文。
 
 【1.7 说明】本模组的 Defs 是从工坊本体（Miho, the celestial fox / 2816826107）的 1.6 版本复制后改的，
 体积 83,271 字节 vs 本体 83,280 字节（只删了那一处多余的身体调用）。
