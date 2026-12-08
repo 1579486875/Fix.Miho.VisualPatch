@@ -16,3 +16,14 @@ __pycache__/
 *.bak2-*
 *.bak_*
 *_bak_*
+
+# ── 凭据类文件：绝不许入库（AGENTS.md 硬性要求）──
+keystore.local
+*.jks
+*.p12
+*.pfx
+*.keystore
+*.pem
+.env
+.env.*
+!.env.example
